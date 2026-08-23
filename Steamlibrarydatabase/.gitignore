@@ -1,0 +1,19 @@
+# Environment variables / secrets 
+.env
+
+# Python virtual environment
+.venv/
+
+# Python cahce / compiled files
+__pycache__/
+*.pyc
+*.pyo 
+*.pyd
+
+# Testing / tooling caches
+.pytest_cache/
+.mypy_cache/
+
+# OS-generated files
+Thumbs.db
+.DS_Store
