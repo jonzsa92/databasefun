@@ -1,4 +1,4 @@
-\# Changelog
+﻿# Changelog
 
 
 
@@ -6,73 +6,74 @@ All notable changes to the Steam Library Database project will be documented in 
 
 
 
-\## \[0.2.0] - 2026-11-26
+## [0.2.0] - 2026-11-26
 
 
 
-\### Added
+### Added
 
 
 
-\- Steam achievement API integration.
+- Steam achievement API integration.
 
-\- Achievement definitions and personal achievement progress tables.
+- Achievement definitions and personal achievement progress tables.
 
-\- Dedicated JSON transformation and data validation modules.
+- Dedicated JSON transformation and data validation modules.
 
-\- Batch achievement imports using parameterized SQL.
+- Batch achievement imports using parameterized SQL.
 
-\- Transactional achievement loading with upsert functionality.
+- Transactional achievement loading with upsert functionality.
 
-\- Database-driven game selection.
+- Database-driven game selection.
 
-\- Persistent execution logging.
+- Persistent execution logging.
 
-\- Configurable batch sizes using command-line arguments.
+- Configurable batch sizes using command-line arguments.
 
-\- Incremental initial ingestion.
+- Incremental initial ingestion.
 
-\- Persistent achievement import status tracking.
+- Persistent achievement import status tracking.
 
-\- Custom exception handling for games without Steam statistics.
+- Custom exception handling for games without Steam statistics.
 
-\- Conditional retry eligibility with attempt limits and cooldowns.
+- Conditional retry eligibility with attempt limits and cooldowns.
 
-\- Analytical and operational monitoring queries.
-
-
-
-\### Fixed
+- Analytical and operational monitoring queries.
 
 
 
-\- PostgreSQL parameter type ambiguity through explicit type casting.
-
-\- Incorrect classification of games without Steam statistics as unexpected import failures.
-
-\- Repeated selection of games already classified as having no statistics.
+### Fixed
 
 
 
-\## \[0.1.0]
+- PostgreSQL parameter type ambiguity through explicit type casting.
+
+- Incorrect classification of games without Steam statistics as unexpected import failures.
+
+- Repeated selection of games already classified as having no statistics.
 
 
 
-\### Added
+## [0.1.0]
 
 
 
-\- Initial PostgreSQL database schema.
+### Added
 
-\- Steam Web API integration for owned games and playtime.
 
-\- Reusable PostgreSQL connection module.
 
-\- Environment-based configuration.
+- Initial PostgreSQL database schema.
 
-\- Initial Steam library ETL pipeline.
+- Steam Web API integration for owned games and playtime.
 
-\- Upsert functionality for repeatable library imports.
+- Reusable PostgreSQL connection module.
 
-\- Python dependency management and Git ignore configuration.
+- Environment-based configuration.
+
+- Initial Steam library ETL pipeline.
+
+- Upsert functionality for repeatable library imports.
+
+- Python dependency management and Git ignore configuration.
+
 
