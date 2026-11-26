@@ -29,6 +29,50 @@ def get_owned_games():
 
     return data["response"]
 
+def get_game_schema(app_id):
+    url = (
+        "https://api.steampowered.com/"
+        "ISteamUserStats/GetSchemaForGame/v2/"
+    )
+
+    params = {
+        "key": STEAM_API_KEY,
+        "appid": app_id,
+        "l": "english",
+    }
+
+    response = requests.get(
+        url,
+        params=params,
+        timeout=30
+    )
+
+    response.raise_for_status()
+
+    return response.json()
+
+def get_player_achievements(app_id):
+    url = (
+        "https://api.steampowered.com/"
+        "ISteamUserStats/GetPlayerAchievements/v1/"
+    )
+
+    params = {
+        "key": STEAM_API_KEY,
+        "steamid": STEAM_ID,
+        "appid": app_id,
+        "l": "english",
+    }
+
+    response = requests.get(
+        url,
+        params=params,
+        timeout=30
+    )
+
+    response.raise_for_status()
+
+    return response.json()
 
 if __name__ == "__main__":
     library = get_owned_games()
